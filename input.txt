@@ -1,0 +1,18 @@
+^ line comment test
+if (1) then
+  if (2) then
+    x = 10 ^ Another comment
+  else
+    x = 20
+;
+
+% This is a
+multi line test
+
+comment %
+
+while (1) do
+  while (2) do
+    y = 30
+  ;
+

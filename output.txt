@@ -1,0 +1,32 @@
+push 1
+pop r2
+cmp r2, 0
+be else0
+push 2
+pop r2
+cmp r2, 0
+be else1
+push 10
+pop x
+b endif1
+else1:
+push 20
+pop x
+endif1:
+else0:
+while0:
+push 1
+pop r2
+cmp r2, 0
+be endwhile0
+while1:
+push 2
+pop r2
+cmp r2, 0
+be endwhile1
+push 30
+pop y
+b while1
+endwhile1:
+b while0
+endwhile0:
